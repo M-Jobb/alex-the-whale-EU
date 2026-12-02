@@ -1,6 +1,6 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-01T09:53:56.245474+00:00",
+  "last_updated": "2026-12-02T16:45:40.566574+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 1109.194667340642,
   "pending_orders": [
@@ -15,39 +15,62 @@
       "stop_local": 296.3519940185547,
       "target_local": 418.52699356079086,
       "atr_local": 20.362499923706025,
-      "opprettet_dato": "2026-12-01T09:53:01.403076+00:00",
-      "utloper_dato": "2026-12-11T09:53:01.403076+00:00",
+      "opprettet_dato": "2026-12-02T16:44:22.564271+00:00",
+      "utloper_dato": "2026-12-12T16:44:22.564271+00:00",
       "signal_snapshot": {
-        "score": 85.45688183028618,
+        "score": 90.4601809684873,
         "rs_score": 100.0,
-        "vsa_score": 71.52293943428725,
+        "vsa_score": 88.200603228291,
         "wyckoff_phase": "markup",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-01"
+        "dato": "2026-12-02"
       }
     },
     {
-      "symbol": "SKF-B.ST",
-      "name": "SKF B",
-      "sector": "Industrial Goods",
+      "symbol": "EVO.ST",
+      "name": "Evolution",
+      "sector": "Travel Leisure",
       "region": "NORDIC",
       "currency": "SEK",
-      "signal_type": "Spring",
-      "signal_pris_local": 265.1000061035156,
-      "stop_local": 249.216005859375,
-      "target_local": 296.86800659179687,
-      "atr_local": 7.942000122070311,
-      "opprettet_dato": "2026-12-01T09:53:01.403076+00:00",
-      "utloper_dato": "2026-12-11T09:53:01.403076+00:00",
+      "signal_type": "Markup",
+      "signal_pris_local": 882.3899999999999,
+      "stop_local": 831.6279760742187,
+      "target_local": 983.9140478515621,
+      "atr_local": 25.381011962890568,
+      "opprettet_dato": "2026-12-02T16:44:22.564271+00:00",
+      "utloper_dato": "2026-12-12T16:44:22.564271+00:00",
       "signal_snapshot": {
-        "score": 76.81647189504417,
-        "rs_score": 52.63276737456051,
-        "vsa_score": 76.75547227558673,
+        "score": 78.48016787115071,
+        "rs_score": 69.60333702854808,
+        "vsa_score": 71.99722254195432,
         "wyckoff_phase": "accumulation",
-        "triple_rs": false,
-        "obv_rising": "False",
-        "dato": "2026-12-01"
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-02"
+      }
+    },
+    {
+      "symbol": "DGE.L",
+      "name": "Diageo",
+      "sector": "Food Beverage",
+      "region": "EUROPE",
+      "currency": "GBP",
+      "signal_type": "Markup",
+      "signal_pris_local": 18.370736297607422,
+      "stop_local": 18.1447,
+      "target_local": 18.822808892822266,
+      "atr_local": 0.18370736297607423,
+      "opprettet_dato": "2026-12-02T16:44:22.564271+00:00",
+      "utloper_dato": "2026-12-12T16:44:22.564271+00:00",
+      "signal_snapshot": {
+        "score": 79.90039595427173,
+        "rs_score": 88.00131984757245,
+        "vsa_score": 65.0,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-02"
       }
     },
     {
@@ -61,16 +84,16 @@
       "stop_local": 24.541061425781248,
       "target_local": 33.3781271484375,
       "atr_local": 1.4728442871093748,
-      "opprettet_dato": "2026-12-01T09:53:01.403076+00:00",
-      "utloper_dato": "2026-12-11T09:53:01.403076+00:00",
+      "opprettet_dato": "2026-12-02T16:44:22.564271+00:00",
+      "utloper_dato": "2026-12-12T16:44:22.564271+00:00",
       "signal_snapshot": {
-        "score": 78.16888945076163,
-        "rs_score": 83.09851783533009,
-        "vsa_score": 57.464447000541995,
+        "score": 72.40251148765921,
+        "rs_score": 71.34170495886403,
+        "vsa_score": 50.0,
         "wyckoff_phase": "accumulation",
         "triple_rs": true,
         "obv_rising": "False",
-        "dato": "2026-12-01"
+        "dato": "2026-12-02"
       }
     }
   ],
@@ -445,6 +468,11 @@
           "trigger_dato": "2026-11-20T02:14:08.635767+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-02T16:44:22.564271+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -610,11 +638,11 @@
       ],
       "opened_at": "2026-11-28T03:13:46.086241+00:00",
       "initial_stop_local": 157.92,
-      "current_stop_local": 169.42,
+      "current_stop_local": 169.81999389648436,
       "target_local": 180.06000915527346,
       "atr_local": 3.6900015258789125,
       "stop_type": "trailing_atr",
-      "high_water_local": 176.8000030517578,
+      "high_water_local": 177.1999969482422,
       "low_water_local": 170.87069694519042,
       "pyramid_count": 0,
       "skipped_pyramids": [
@@ -625,6 +653,11 @@
         },
         {
           "trigger_dato": "2026-12-01T09:53:01.403076+00:00",
+          "trigger_pris": 174.56069847106932,
+          "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-02T16:44:22.564271+00:00",
           "trigger_pris": 174.56069847106932,
           "grunn": "for lite kontanter"
         }
@@ -639,11 +672,11 @@
         "dato": "2026-11-25"
       },
       "mae_local": 169.3000030517578,
-      "mfe_local": 176.8000030517578,
+      "mfe_local": 177.1999969482422,
       "mae_pct": -0.9192295235598169,
-      "mfe_pct": 3.4700543818050322,
+      "mfe_pct": 3.7041459514161046,
       "mae_dato": "2026-11-28T03:13:46.086241+00:00",
-      "mfe_dato": "2026-12-01T09:53:01.403076+00:00",
+      "mfe_dato": "2026-12-02T16:44:22.564271+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
       "orig_stop_pnl_pct": null,
@@ -664,6 +697,11 @@
         {
           "date": "2026-12-01T09:53:01.403076+00:00",
           "stop_local": 169.42,
+          "type": "trailing_atr_update"
+        },
+        {
+          "date": "2026-12-02T16:44:22.564271+00:00",
+          "stop_local": 169.81999389648436,
           "type": "trailing_atr_update"
         }
       ]
@@ -4428,6 +4466,22 @@
         "obv_rising": "True",
         "dato": "2026-11-26"
       }
+    },
+    {
+      "symbol": "SUBC.OL",
+      "signal_pris": 337.07699386596676,
+      "open_pris": 380.0,
+      "gap_pct": 12.733887780873253,
+      "dato": "2026-12-02T16:44:22.564271+00:00",
+      "signal_snapshot": {
+        "score": 85.45688183028618,
+        "rs_score": 100.0,
+        "vsa_score": 71.52293943428725,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-01"
+      }
     }
   ],
   "equity_curve": [
@@ -5282,6 +5336,12 @@
       "equity_nok": 87073.81673478693,
       "n_open": 5,
       "n_pending": 3
+    },
+    {
+      "date": "2026-12-02",
+      "equity_nok": 87572.10718583674,
+      "n_open": 5,
+      "n_pending": 4
     }
   ]
 }
