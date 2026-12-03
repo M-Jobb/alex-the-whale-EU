@@ -1,8 +1,8 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-02T16:45:40.566574+00:00",
+  "last_updated": "2026-12-03T20:59:15.834862+00:00",
   "start_kapital_nok": 100000.0,
-  "kontanter_nok": 1109.194667340642,
+  "kontanter_nok": 18278.669785367987,
   "pending_orders": [
     {
       "symbol": "SUBC.OL",
@@ -15,8 +15,8 @@
       "stop_local": 296.3519940185547,
       "target_local": 418.52699356079086,
       "atr_local": 20.362499923706025,
-      "opprettet_dato": "2026-12-02T16:44:22.564271+00:00",
-      "utloper_dato": "2026-12-12T16:44:22.564271+00:00",
+      "opprettet_dato": "2026-12-03T20:58:01.634365+00:00",
+      "utloper_dato": "2026-12-13T20:58:01.634365+00:00",
       "signal_snapshot": {
         "score": 90.4601809684873,
         "rs_score": 100.0,
@@ -24,7 +24,7 @@
         "wyckoff_phase": "markup",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-02"
+        "dato": "2026-12-03"
       }
     },
     {
@@ -38,16 +38,39 @@
       "stop_local": 831.6279760742187,
       "target_local": 983.9140478515621,
       "atr_local": 25.381011962890568,
-      "opprettet_dato": "2026-12-02T16:44:22.564271+00:00",
-      "utloper_dato": "2026-12-12T16:44:22.564271+00:00",
+      "opprettet_dato": "2026-12-03T20:58:01.634365+00:00",
+      "utloper_dato": "2026-12-13T20:58:01.634365+00:00",
       "signal_snapshot": {
-        "score": 78.48016787115071,
-        "rs_score": 69.60333702854808,
+        "score": 77.51900587783028,
+        "rs_score": 66.39946371747995,
         "vsa_score": 71.99722254195432,
         "wyckoff_phase": "accumulation",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-02"
+        "dato": "2026-12-03"
+      }
+    },
+    {
+      "symbol": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "EUROPE",
+      "currency": "EUR",
+      "signal_type": "Markup",
+      "signal_pris_local": 22.190399923324584,
+      "stop_local": 21.981400299072266,
+      "target_local": 22.60839917182922,
+      "atr_local": 0.22190399923324586,
+      "opprettet_dato": "2026-12-03T20:58:01.634365+00:00",
+      "utloper_dato": "2026-12-13T20:58:01.634365+00:00",
+      "signal_snapshot": {
+        "score": 78.89932093539949,
+        "rs_score": 71.998791336984,
+        "vsa_score": 77.6656117810143,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-03"
       }
     },
     {
@@ -61,16 +84,16 @@
       "stop_local": 18.1447,
       "target_local": 18.822808892822266,
       "atr_local": 0.18370736297607423,
-      "opprettet_dato": "2026-12-02T16:44:22.564271+00:00",
-      "utloper_dato": "2026-12-12T16:44:22.564271+00:00",
+      "opprettet_dato": "2026-12-03T20:58:01.634365+00:00",
+      "utloper_dato": "2026-12-13T20:58:01.634365+00:00",
       "signal_snapshot": {
-        "score": 79.90039595427173,
-        "rs_score": 88.00131984757245,
+        "score": 76.3066642018485,
+        "rs_score": 76.02221400616168,
         "vsa_score": 65.0,
         "wyckoff_phase": "markup",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-02"
+        "dato": "2026-12-03"
       }
     },
     {
@@ -84,16 +107,16 @@
       "stop_local": 24.541061425781248,
       "target_local": 33.3781271484375,
       "atr_local": 1.4728442871093748,
-      "opprettet_dato": "2026-12-02T16:44:22.564271+00:00",
-      "utloper_dato": "2026-12-12T16:44:22.564271+00:00",
+      "opprettet_dato": "2026-12-03T20:58:01.634365+00:00",
+      "utloper_dato": "2026-12-13T20:58:01.634365+00:00",
       "signal_snapshot": {
-        "score": 72.40251148765921,
-        "rs_score": 71.34170495886403,
+        "score": 73.13460732770233,
+        "rs_score": 73.78202442567445,
         "vsa_score": 50.0,
         "wyckoff_phase": "accumulation",
         "triple_rs": true,
         "obv_rising": "False",
-        "dato": "2026-12-02"
+        "dato": "2026-12-03"
       }
     }
   ],
@@ -473,6 +496,11 @@
           "trigger_dato": "2026-12-02T16:44:22.564271+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-03T20:58:01.634365+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -609,100 +637,6 @@
           "date": "2026-11-12T02:12:37.460540+00:00",
           "stop_local": 415.4219940185547,
           "type": "initial_wyckoff"
-        }
-      ]
-    },
-    {
-      "symbol": "NOD.OL",
-      "name": "Nordic Semiconductor",
-      "sector": "Technology",
-      "region": "OSLO",
-      "currency": "NOK",
-      "signal_type": "Spring",
-      "fill_type": "market_zone",
-      "signal_pris_local": 165.3000030517578,
-      "initial_entry_local": 170.87069694519042,
-      "avg_entry_local": 170.87069694519042,
-      "shares": 96,
-      "kostnad_nok": 16502.58690673828,
-      "sizing_method": "capital_capped",
-      "fills": [
-        {
-          "date": "2026-11-28T03:13:46.086241+00:00",
-          "price_local": 170.87069694519042,
-          "shares": 96,
-          "cost_nok": 16502.58690673828,
-          "type": "initial",
-          "fill_type": "market_zone"
-        }
-      ],
-      "opened_at": "2026-11-28T03:13:46.086241+00:00",
-      "initial_stop_local": 157.92,
-      "current_stop_local": 169.81999389648436,
-      "target_local": 180.06000915527346,
-      "atr_local": 3.6900015258789125,
-      "stop_type": "trailing_atr",
-      "high_water_local": 177.1999969482422,
-      "low_water_local": 170.87069694519042,
-      "pyramid_count": 0,
-      "skipped_pyramids": [
-        {
-          "trigger_dato": "2026-11-28T03:13:46.086241+00:00",
-          "trigger_pris": 174.56069847106932,
-          "grunn": "for lite kontanter"
-        },
-        {
-          "trigger_dato": "2026-12-01T09:53:01.403076+00:00",
-          "trigger_pris": 174.56069847106932,
-          "grunn": "for lite kontanter"
-        },
-        {
-          "trigger_dato": "2026-12-02T16:44:22.564271+00:00",
-          "trigger_pris": 174.56069847106932,
-          "grunn": "for lite kontanter"
-        }
-      ],
-      "signal_snapshot": {
-        "score": 64.9210683819507,
-        "rs_score": 63.660929781774385,
-        "vsa_score": 72.7426314913946,
-        "wyckoff_phase": "distribution",
-        "triple_rs": false,
-        "obv_rising": "False",
-        "dato": "2026-11-25"
-      },
-      "mae_local": 169.3000030517578,
-      "mfe_local": 177.1999969482422,
-      "mae_pct": -0.9192295235598169,
-      "mfe_pct": 3.7041459514161046,
-      "mae_dato": "2026-11-28T03:13:46.086241+00:00",
-      "mfe_dato": "2026-12-02T16:44:22.564271+00:00",
-      "orig_stop_truffet": false,
-      "orig_stop_dato": null,
-      "orig_stop_pnl_pct": null,
-      "orig_target_truffet": false,
-      "orig_target_dato": null,
-      "orig_target_pnl_pct": null,
-      "stop_historie": [
-        {
-          "date": "2026-11-28T03:13:46.086241+00:00",
-          "stop_local": 157.92,
-          "type": "initial_wyckoff"
-        },
-        {
-          "date": "2026-11-28T03:13:46.086241+00:00",
-          "stop_local": 168.11999694824217,
-          "type": "trailing_atr_initial"
-        },
-        {
-          "date": "2026-12-01T09:53:01.403076+00:00",
-          "stop_local": 169.42,
-          "type": "trailing_atr_update"
-        },
-        {
-          "date": "2026-12-02T16:44:22.564271+00:00",
-          "stop_local": 169.81999389648436,
-          "type": "trailing_atr_update"
         }
       ]
     }
@@ -2656,6 +2590,122 @@
       "pnl_pct_local": -1.051801376168704,
       "reason": "stop_loss",
       "closed_at": "2026-11-24T05:17:07.701484+00:00"
+    },
+    {
+      "symbol": "NOD.OL",
+      "name": "Nordic Semiconductor",
+      "sector": "Technology",
+      "region": "OSLO",
+      "currency": "NOK",
+      "signal_type": "Spring",
+      "fill_type": "market_zone",
+      "signal_pris_local": 165.3000030517578,
+      "initial_entry_local": 170.87069694519042,
+      "avg_entry_local": 170.87069694519042,
+      "shares": 96,
+      "kostnad_nok": 16502.58690673828,
+      "sizing_method": "capital_capped",
+      "fills": [
+        {
+          "date": "2026-11-28T03:13:46.086241+00:00",
+          "price_local": 170.87069694519042,
+          "shares": 96,
+          "cost_nok": 16502.58690673828,
+          "type": "initial",
+          "fill_type": "market_zone"
+        }
+      ],
+      "opened_at": "2026-11-28T03:13:46.086241+00:00",
+      "initial_stop_local": 157.92,
+      "current_stop_local": 173.11999694824217,
+      "target_local": 180.06000915527346,
+      "atr_local": 3.6900015258789125,
+      "stop_type": "trailing_atr",
+      "high_water_local": 180.5,
+      "low_water_local": 170.87069694519042,
+      "pyramid_count": 0,
+      "skipped_pyramids": [
+        {
+          "trigger_dato": "2026-11-28T03:13:46.086241+00:00",
+          "trigger_pris": 174.56069847106932,
+          "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-01T09:53:01.403076+00:00",
+          "trigger_pris": 174.56069847106932,
+          "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-02T16:44:22.564271+00:00",
+          "trigger_pris": 174.56069847106932,
+          "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-03T20:58:01.634365+00:00",
+          "trigger_pris": 174.56069847106932,
+          "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-03T20:58:01.634365+00:00",
+          "trigger_pris": 178.25069999694824,
+          "grunn": "for lite kontanter"
+        }
+      ],
+      "signal_snapshot": {
+        "score": 64.9210683819507,
+        "rs_score": 63.660929781774385,
+        "vsa_score": 72.7426314913946,
+        "wyckoff_phase": "distribution",
+        "triple_rs": false,
+        "obv_rising": "False",
+        "dato": "2026-11-25"
+      },
+      "mae_local": 169.3000030517578,
+      "mfe_local": 180.5,
+      "mae_pct": -0.9192295235598169,
+      "mfe_pct": 5.6354326557808365,
+      "mae_dato": "2026-11-28T03:13:46.086241+00:00",
+      "mfe_dato": "2026-12-03T20:58:01.634365+00:00",
+      "orig_stop_truffet": false,
+      "orig_stop_dato": null,
+      "orig_stop_pnl_pct": null,
+      "orig_target_truffet": true,
+      "orig_target_dato": "2026-12-03T20:58:01.634365+00:00",
+      "orig_target_pnl_pct": 5.377933358012044,
+      "stop_historie": [
+        {
+          "date": "2026-11-28T03:13:46.086241+00:00",
+          "stop_local": 157.92,
+          "type": "initial_wyckoff"
+        },
+        {
+          "date": "2026-11-28T03:13:46.086241+00:00",
+          "stop_local": 168.11999694824217,
+          "type": "trailing_atr_initial"
+        },
+        {
+          "date": "2026-12-01T09:53:01.403076+00:00",
+          "stop_local": 169.42,
+          "type": "trailing_atr_update"
+        },
+        {
+          "date": "2026-12-02T16:44:22.564271+00:00",
+          "stop_local": 169.81999389648436,
+          "type": "trailing_atr_update"
+        },
+        {
+          "date": "2026-12-03T20:58:01.634365+00:00",
+          "stop_local": 173.11999694824217,
+          "type": "trailing_atr_update"
+        }
+      ],
+      "exit_pris_local": 179.87994914611818,
+      "exit_proceeds_nok": 17169.475118027345,
+      "pnl_nok": 666.8882112890642,
+      "pnl_pct": 4.041113160366164,
+      "pnl_pct_local": 5.272555424654013,
+      "reason": "target",
+      "closed_at": "2026-12-03T20:58:01.634365+00:00"
     }
   ],
   "missed_extended": [
@@ -4482,6 +4532,38 @@
         "obv_rising": "True",
         "dato": "2026-12-01"
       }
+    },
+    {
+      "symbol": "SUBC.OL",
+      "signal_pris": 337.07699386596676,
+      "open_pris": 382.6000061035156,
+      "gap_pct": 13.505226718513574,
+      "dato": "2026-12-03T20:58:01.634365+00:00",
+      "signal_snapshot": {
+        "score": 90.4601809684873,
+        "rs_score": 100.0,
+        "vsa_score": 88.200603228291,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-02"
+      }
+    },
+    {
+      "symbol": "DGE.L",
+      "signal_pris": 18.370736297607422,
+      "open_pris": 19.89,
+      "gap_pct": 8.270020742665851,
+      "dato": "2026-12-03T20:58:01.634365+00:00",
+      "signal_snapshot": {
+        "score": 79.90039595427173,
+        "rs_score": 88.00131984757245,
+        "vsa_score": 65.0,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-02"
+      }
     }
   ],
   "equity_curve": [
@@ -5342,6 +5424,12 @@
       "equity_nok": 87572.10718583674,
       "n_open": 5,
       "n_pending": 4
+    },
+    {
+      "date": "2026-12-03",
+      "equity_nok": 87286.32342324885,
+      "n_open": 4,
+      "n_pending": 5
     }
   ]
 }
