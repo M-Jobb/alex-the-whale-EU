@@ -1,8 +1,8 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-03T20:59:15.834862+00:00",
+  "last_updated": "2026-12-04T10:37:55.804249+00:00",
   "start_kapital_nok": 100000.0,
-  "kontanter_nok": 18278.669785367987,
+  "kontanter_nok": 2280.766765367991,
   "pending_orders": [
     {
       "symbol": "SUBC.OL",
@@ -15,62 +15,16 @@
       "stop_local": 296.3519940185547,
       "target_local": 418.52699356079086,
       "atr_local": 20.362499923706025,
-      "opprettet_dato": "2026-12-03T20:58:01.634365+00:00",
-      "utloper_dato": "2026-12-13T20:58:01.634365+00:00",
+      "opprettet_dato": "2026-12-04T10:36:48.154840+00:00",
+      "utloper_dato": "2026-12-14T10:36:48.154840+00:00",
       "signal_snapshot": {
-        "score": 90.4601809684873,
+        "score": 91.41708381770152,
         "rs_score": 100.0,
-        "vsa_score": 88.200603228291,
+        "vsa_score": 91.39027939233844,
         "wyckoff_phase": "markup",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-03"
-      }
-    },
-    {
-      "symbol": "EVO.ST",
-      "name": "Evolution",
-      "sector": "Travel Leisure",
-      "region": "NORDIC",
-      "currency": "SEK",
-      "signal_type": "Markup",
-      "signal_pris_local": 882.3899999999999,
-      "stop_local": 831.6279760742187,
-      "target_local": 983.9140478515621,
-      "atr_local": 25.381011962890568,
-      "opprettet_dato": "2026-12-03T20:58:01.634365+00:00",
-      "utloper_dato": "2026-12-13T20:58:01.634365+00:00",
-      "signal_snapshot": {
-        "score": 77.51900587783028,
-        "rs_score": 66.39946371747995,
-        "vsa_score": 71.99722254195432,
-        "wyckoff_phase": "accumulation",
-        "triple_rs": true,
-        "obv_rising": "True",
-        "dato": "2026-12-03"
-      }
-    },
-    {
-      "symbol": "IBE.MC",
-      "name": "Iberdrola",
-      "sector": "Utilities",
-      "region": "EUROPE",
-      "currency": "EUR",
-      "signal_type": "Markup",
-      "signal_pris_local": 22.190399923324584,
-      "stop_local": 21.981400299072266,
-      "target_local": 22.60839917182922,
-      "atr_local": 0.22190399923324586,
-      "opprettet_dato": "2026-12-03T20:58:01.634365+00:00",
-      "utloper_dato": "2026-12-13T20:58:01.634365+00:00",
-      "signal_snapshot": {
-        "score": 78.89932093539949,
-        "rs_score": 71.998791336984,
-        "vsa_score": 77.6656117810143,
-        "wyckoff_phase": "markup",
-        "triple_rs": true,
-        "obv_rising": "True",
-        "dato": "2026-12-03"
+        "dato": "2026-12-04"
       }
     },
     {
@@ -84,16 +38,39 @@
       "stop_local": 18.1447,
       "target_local": 18.822808892822266,
       "atr_local": 0.18370736297607423,
-      "opprettet_dato": "2026-12-03T20:58:01.634365+00:00",
-      "utloper_dato": "2026-12-13T20:58:01.634365+00:00",
+      "opprettet_dato": "2026-12-04T10:36:48.154840+00:00",
+      "utloper_dato": "2026-12-14T10:36:48.154840+00:00",
       "signal_snapshot": {
-        "score": 76.3066642018485,
-        "rs_score": 76.02221400616168,
+        "score": 80.86025996504455,
+        "rs_score": 91.20086655014848,
         "vsa_score": 65.0,
         "wyckoff_phase": "markup",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-03"
+        "dato": "2026-12-04"
+      }
+    },
+    {
+      "symbol": "IBE.MC",
+      "name": "Iberdrola",
+      "sector": "Utilities",
+      "region": "EUROPE",
+      "currency": "EUR",
+      "signal_type": "Markup",
+      "signal_pris_local": 22.190399923324584,
+      "stop_local": 21.981400299072266,
+      "target_local": 22.60839917182922,
+      "atr_local": 0.22190399923324586,
+      "opprettet_dato": "2026-12-04T10:36:48.154840+00:00",
+      "utloper_dato": "2026-12-14T10:36:48.154840+00:00",
+      "signal_snapshot": {
+        "score": 78.87982392439356,
+        "rs_score": 77.93618583201159,
+        "vsa_score": 71.66322724930028,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-04"
       }
     },
     {
@@ -107,16 +84,16 @@
       "stop_local": 24.541061425781248,
       "target_local": 33.3781271484375,
       "atr_local": 1.4728442871093748,
-      "opprettet_dato": "2026-12-03T20:58:01.634365+00:00",
-      "utloper_dato": "2026-12-13T20:58:01.634365+00:00",
+      "opprettet_dato": "2026-12-04T10:36:48.154840+00:00",
+      "utloper_dato": "2026-12-14T10:36:48.154840+00:00",
       "signal_snapshot": {
-        "score": 73.13460732770233,
-        "rs_score": 73.78202442567445,
+        "score": 73.38222180070164,
+        "rs_score": 74.6074060023388,
         "vsa_score": 50.0,
         "wyckoff_phase": "accumulation",
         "triple_rs": true,
         "obv_rising": "False",
-        "dato": "2026-12-03"
+        "dato": "2026-12-04"
       }
     }
   ],
@@ -501,6 +478,11 @@
           "trigger_dato": "2026-12-03T20:58:01.634365+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-04T10:36:48.154840+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -636,6 +618,69 @@
         {
           "date": "2026-11-12T02:12:37.460540+00:00",
           "stop_local": 415.4219940185547,
+          "type": "initial_wyckoff"
+        }
+      ]
+    },
+    {
+      "symbol": "EVO.ST",
+      "name": "Evolution",
+      "sector": "Travel Leisure",
+      "region": "NORDIC",
+      "currency": "SEK",
+      "signal_type": "Markup",
+      "fill_type": "limit",
+      "signal_pris_local": 882.3899999999999,
+      "initial_entry_local": 883.2723899999997,
+      "avg_entry_local": 883.2723899999997,
+      "shares": 18,
+      "kostnad_nok": 15997.903019999996,
+      "sizing_method": "capital_capped",
+      "fills": [
+        {
+          "date": "2026-12-04T10:36:48.154840+00:00",
+          "price_local": 883.2723899999997,
+          "shares": 18,
+          "cost_nok": 15997.903019999996,
+          "type": "initial",
+          "fill_type": "limit"
+        }
+      ],
+      "opened_at": "2026-12-04T10:36:48.154840+00:00",
+      "initial_stop_local": 831.6279760742187,
+      "current_stop_local": 831.6279760742187,
+      "target_local": 983.9140478515621,
+      "atr_local": 25.381011962890568,
+      "stop_type": "wyckoff",
+      "high_water_local": 883.2723899999997,
+      "low_water_local": 883.2723899999997,
+      "pyramid_count": 0,
+      "skipped_pyramids": [],
+      "signal_snapshot": {
+        "score": 77.51900587783028,
+        "rs_score": 66.39946371747995,
+        "vsa_score": 71.99722254195432,
+        "wyckoff_phase": "accumulation",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-03"
+      },
+      "mae_local": 849.2000122070312,
+      "mfe_local": 883.2723899999997,
+      "mae_pct": -3.8575164557072217,
+      "mfe_pct": 0.0,
+      "mae_dato": "2026-12-04T10:36:48.154840+00:00",
+      "mfe_dato": "2026-12-04T10:36:48.154840+00:00",
+      "orig_stop_truffet": false,
+      "orig_stop_dato": null,
+      "orig_stop_pnl_pct": null,
+      "orig_target_truffet": false,
+      "orig_target_dato": null,
+      "orig_target_pnl_pct": null,
+      "stop_historie": [
+        {
+          "date": "2026-12-04T10:36:48.154840+00:00",
+          "stop_local": 831.6279760742187,
           "type": "initial_wyckoff"
         }
       ]
@@ -4564,6 +4609,54 @@
         "obv_rising": "True",
         "dato": "2026-12-02"
       }
+    },
+    {
+      "symbol": "SUBC.OL",
+      "signal_pris": 337.07699386596676,
+      "open_pris": 375.3999938964844,
+      "gap_pct": 11.369212591754675,
+      "dato": "2026-12-04T10:36:48.154840+00:00",
+      "signal_snapshot": {
+        "score": 90.4601809684873,
+        "rs_score": 100.0,
+        "vsa_score": 88.200603228291,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-03"
+      }
+    },
+    {
+      "symbol": "IBE.MC",
+      "signal_pris": 22.190399923324584,
+      "open_pris": 23.760000228881836,
+      "gap_pct": 7.073330408558465,
+      "dato": "2026-12-04T10:36:48.154840+00:00",
+      "signal_snapshot": {
+        "score": 78.89932093539949,
+        "rs_score": 71.998791336984,
+        "vsa_score": 77.6656117810143,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-03"
+      }
+    },
+    {
+      "symbol": "DGE.L",
+      "signal_pris": 18.370736297607422,
+      "open_pris": 20.34,
+      "gap_pct": 10.719568723269157,
+      "dato": "2026-12-04T10:36:48.154840+00:00",
+      "signal_snapshot": {
+        "score": 76.3066642018485,
+        "rs_score": 76.02221400616168,
+        "vsa_score": 65.0,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-03"
+      }
     }
   ],
   "equity_curve": [
@@ -5430,6 +5523,12 @@
       "equity_nok": 87286.32342324885,
       "n_open": 4,
       "n_pending": 5
+    },
+    {
+      "date": "2026-12-04",
+      "equity_nok": 87816.40033794123,
+      "n_open": 5,
+      "n_pending": 4
     }
   ]
 }
