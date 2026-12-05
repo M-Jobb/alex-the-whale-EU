@@ -1,6 +1,6 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-04T10:37:55.804249+00:00",
+  "last_updated": "2026-12-05T02:52:58.462366+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 2280.766765367991,
   "pending_orders": [
@@ -15,39 +15,16 @@
       "stop_local": 296.3519940185547,
       "target_local": 418.52699356079086,
       "atr_local": 20.362499923706025,
-      "opprettet_dato": "2026-12-04T10:36:48.154840+00:00",
-      "utloper_dato": "2026-12-14T10:36:48.154840+00:00",
+      "opprettet_dato": "2026-12-05T02:51:37.577050+00:00",
+      "utloper_dato": "2026-12-15T02:51:37.577050+00:00",
       "signal_snapshot": {
-        "score": 91.41708381770152,
+        "score": 90.4601809684873,
         "rs_score": 100.0,
-        "vsa_score": 91.39027939233844,
+        "vsa_score": 88.200603228291,
         "wyckoff_phase": "markup",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-04"
-      }
-    },
-    {
-      "symbol": "DGE.L",
-      "name": "Diageo",
-      "sector": "Food Beverage",
-      "region": "EUROPE",
-      "currency": "GBP",
-      "signal_type": "Markup",
-      "signal_pris_local": 18.370736297607422,
-      "stop_local": 18.1447,
-      "target_local": 18.822808892822266,
-      "atr_local": 0.18370736297607423,
-      "opprettet_dato": "2026-12-04T10:36:48.154840+00:00",
-      "utloper_dato": "2026-12-14T10:36:48.154840+00:00",
-      "signal_snapshot": {
-        "score": 80.86025996504455,
-        "rs_score": 91.20086655014848,
-        "vsa_score": 65.0,
-        "wyckoff_phase": "markup",
-        "triple_rs": true,
-        "obv_rising": "True",
-        "dato": "2026-12-04"
+        "dato": "2026-12-03"
       }
     },
     {
@@ -61,16 +38,39 @@
       "stop_local": 21.981400299072266,
       "target_local": 22.60839917182922,
       "atr_local": 0.22190399923324586,
-      "opprettet_dato": "2026-12-04T10:36:48.154840+00:00",
-      "utloper_dato": "2026-12-14T10:36:48.154840+00:00",
+      "opprettet_dato": "2026-12-05T02:51:37.577050+00:00",
+      "utloper_dato": "2026-12-15T02:51:37.577050+00:00",
       "signal_snapshot": {
-        "score": 78.87982392439356,
-        "rs_score": 77.93618583201159,
-        "vsa_score": 71.66322724930028,
+        "score": 78.90139379085605,
+        "rs_score": 72.00570085517253,
+        "vsa_score": 77.6656117810143,
         "wyckoff_phase": "markup",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-04"
+        "dato": "2026-12-03"
+      }
+    },
+    {
+      "symbol": "DGE.L",
+      "name": "Diageo",
+      "sector": "Food Beverage",
+      "region": "EUROPE",
+      "currency": "GBP",
+      "signal_type": "Markup",
+      "signal_pris_local": 18.370736297607422,
+      "stop_local": 18.1447,
+      "target_local": 18.822808892822266,
+      "atr_local": 0.18370736297607423,
+      "opprettet_dato": "2026-12-05T02:51:37.577050+00:00",
+      "utloper_dato": "2026-12-15T02:51:37.577050+00:00",
+      "signal_snapshot": {
+        "score": 76.29817534345732,
+        "rs_score": 75.99391781152438,
+        "vsa_score": 65.0,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-03"
       }
     },
     {
@@ -84,16 +84,16 @@
       "stop_local": 24.541061425781248,
       "target_local": 33.3781271484375,
       "atr_local": 1.4728442871093748,
-      "opprettet_dato": "2026-12-04T10:36:48.154840+00:00",
-      "utloper_dato": "2026-12-14T10:36:48.154840+00:00",
+      "opprettet_dato": "2026-12-05T02:51:37.577050+00:00",
+      "utloper_dato": "2026-12-15T02:51:37.577050+00:00",
       "signal_snapshot": {
-        "score": 73.38222180070164,
-        "rs_score": 74.6074060023388,
+        "score": 73.1462942755914,
+        "rs_score": 73.82098091863799,
         "vsa_score": 50.0,
         "wyckoff_phase": "accumulation",
         "triple_rs": true,
         "obv_rising": "False",
-        "dato": "2026-12-04"
+        "dato": "2026-12-03"
       }
     }
   ],
@@ -481,6 +481,11 @@
         },
         {
           "trigger_dato": "2026-12-04T10:36:48.154840+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-05T02:51:37.577050+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
         }
@@ -4657,6 +4662,54 @@
         "obv_rising": "True",
         "dato": "2026-12-03"
       }
+    },
+    {
+      "symbol": "SUBC.OL",
+      "signal_pris": 337.07699386596676,
+      "open_pris": 382.6000061035156,
+      "gap_pct": 13.505226718513574,
+      "dato": "2026-12-05T02:51:37.577050+00:00",
+      "signal_snapshot": {
+        "score": 91.41708381770152,
+        "rs_score": 100.0,
+        "vsa_score": 91.39027939233844,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-04"
+      }
+    },
+    {
+      "symbol": "DGE.L",
+      "signal_pris": 18.370736297607422,
+      "open_pris": 19.89,
+      "gap_pct": 8.270020742665851,
+      "dato": "2026-12-05T02:51:37.577050+00:00",
+      "signal_snapshot": {
+        "score": 80.86025996504455,
+        "rs_score": 91.20086655014848,
+        "vsa_score": 65.0,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-04"
+      }
+    },
+    {
+      "symbol": "IBE.MC",
+      "signal_pris": 22.190399923324584,
+      "open_pris": 23.600000381469727,
+      "gap_pct": 6.352298575130666,
+      "dato": "2026-12-05T02:51:37.577050+00:00",
+      "signal_snapshot": {
+        "score": 78.87982392439356,
+        "rs_score": 77.93618583201159,
+        "vsa_score": 71.66322724930028,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-04"
+      }
     }
   ],
   "equity_curve": [
@@ -5527,6 +5580,12 @@
     {
       "date": "2026-12-04",
       "equity_nok": 87816.40033794123,
+      "n_open": 5,
+      "n_pending": 4
+    },
+    {
+      "date": "2026-12-05",
+      "equity_nok": 86696.42040324885,
       "n_open": 5,
       "n_pending": 4
     }
