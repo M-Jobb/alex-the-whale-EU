@@ -1,55 +1,9 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-08T07:04:52.794572+00:00",
+  "last_updated": "2026-12-09T05:35:58.446186+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 2280.766765367991,
   "pending_orders": [
-    {
-      "symbol": "SUBC.OL",
-      "name": "Subsea 7",
-      "sector": "Energy",
-      "region": "OSLO",
-      "currency": "NOK",
-      "signal_type": "Markup",
-      "signal_pris_local": 337.07699386596676,
-      "stop_local": 296.3519940185547,
-      "target_local": 418.52699356079086,
-      "atr_local": 20.362499923706025,
-      "opprettet_dato": "2026-12-08T07:03:40.837726+00:00",
-      "utloper_dato": "2026-12-18T07:03:40.837726+00:00",
-      "signal_snapshot": {
-        "score": 88.50329913820113,
-        "rs_score": 100.0,
-        "vsa_score": 81.67766379400375,
-        "wyckoff_phase": "markup",
-        "triple_rs": true,
-        "obv_rising": "True",
-        "dato": "2026-12-04"
-      }
-    },
-    {
-      "symbol": "DGE.L",
-      "name": "Diageo",
-      "sector": "Food Beverage",
-      "region": "EUROPE",
-      "currency": "GBP",
-      "signal_type": "Markup",
-      "signal_pris_local": 18.370736297607422,
-      "stop_local": 18.1447,
-      "target_local": 18.822808892822266,
-      "atr_local": 0.18370736297607423,
-      "opprettet_dato": "2026-12-08T07:03:40.837726+00:00",
-      "utloper_dato": "2026-12-18T07:03:40.837726+00:00",
-      "signal_snapshot": {
-        "score": 83.50381493035539,
-        "rs_score": 90.6390285293374,
-        "vsa_score": 74.3736879051806,
-        "wyckoff_phase": "markup",
-        "triple_rs": true,
-        "obv_rising": "True",
-        "dato": "2026-12-04"
-      }
-    },
     {
       "symbol": "ZURN.SW",
       "name": "Zurich Insurance",
@@ -61,39 +15,39 @@
       "stop_local": 617.4,
       "target_local": 656.8110736083984,
       "atr_local": 6.568512268066399,
-      "opprettet_dato": "2026-12-08T07:03:40.837726+00:00",
-      "utloper_dato": "2026-12-18T07:03:40.837726+00:00",
+      "opprettet_dato": "2026-12-09T05:35:00.148469+00:00",
+      "utloper_dato": "2026-12-19T05:35:00.148469+00:00",
       "signal_snapshot": {
-        "score": 81.05241183268988,
-        "rs_score": 83.75785038650467,
+        "score": 81.13943151724543,
+        "rs_score": 84.04791600168981,
         "vsa_score": 73.08352238912829,
         "wyckoff_phase": "markup",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-07"
+        "dato": "2026-12-08"
       }
     },
     {
-      "symbol": "III.L",
-      "name": "3i Group",
-      "sector": "Financial Services",
+      "symbol": "HOLN.SW",
+      "name": "Holcim",
+      "sector": "Construction",
       "region": "EUROPE",
-      "currency": "GBP",
+      "currency": "CHF",
       "signal_type": "Markup",
-      "signal_pris_local": 27.486749999999997,
-      "stop_local": 24.541061425781248,
-      "target_local": 33.3781271484375,
-      "atr_local": 1.4728442871093748,
-      "opprettet_dato": "2026-12-08T07:03:40.837726+00:00",
-      "utloper_dato": "2026-12-18T07:03:40.837726+00:00",
+      "signal_pris_local": 76.78200153350829,
+      "stop_local": 71.0892008972168,
+      "target_local": 88.16760280609128,
+      "atr_local": 2.846400318145747,
+      "opprettet_dato": "2026-12-09T05:35:00.148469+00:00",
+      "utloper_dato": "2026-12-19T05:35:00.148469+00:00",
       "signal_snapshot": {
-        "score": 73.21307809606449,
-        "rs_score": 74.04359365354829,
-        "vsa_score": 50.0,
+        "score": 79.80029851062929,
+        "rs_score": 81.00099503543096,
+        "vsa_score": 65.0,
         "wyckoff_phase": "accumulation",
         "triple_rs": true,
-        "obv_rising": "False",
-        "dato": "2026-12-04"
+        "obv_rising": "True",
+        "dato": "2026-12-08"
       }
     }
   ],
@@ -491,6 +445,11 @@
         },
         {
           "trigger_dato": "2026-12-08T07:03:40.837726+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-09T05:35:00.148469+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
         }
@@ -4763,6 +4722,54 @@
         "obv_rising": "True",
         "dato": "2026-12-03"
       }
+    },
+    {
+      "symbol": "SUBC.OL",
+      "signal_pris": 337.07699386596676,
+      "open_pris": 377.3999938964844,
+      "gap_pct": 11.962548843232955,
+      "dato": "2026-12-09T05:35:00.148469+00:00",
+      "signal_snapshot": {
+        "score": 88.50329913820113,
+        "rs_score": 100.0,
+        "vsa_score": 81.67766379400375,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-04"
+      }
+    },
+    {
+      "symbol": "DGE.L",
+      "signal_pris": 18.370736297607422,
+      "open_pris": 20.26,
+      "gap_pct": 10.284093526717463,
+      "dato": "2026-12-09T05:35:00.148469+00:00",
+      "signal_snapshot": {
+        "score": 83.50381493035539,
+        "rs_score": 90.6390285293374,
+        "vsa_score": 74.3736879051806,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-04"
+      }
+    },
+    {
+      "symbol": "ZURN.SW",
+      "signal_pris": 630.5370245361328,
+      "open_pris": 667.2000122070312,
+      "gap_pct": 5.814565401273675,
+      "dato": "2026-12-09T05:35:00.148469+00:00",
+      "signal_snapshot": {
+        "score": 81.05241183268988,
+        "rs_score": 83.75785038650467,
+        "vsa_score": 73.08352238912829,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-07"
+      }
     }
   ],
   "equity_curve": [
@@ -5647,6 +5654,12 @@
       "equity_nok": 88670.43029094416,
       "n_open": 5,
       "n_pending": 4
+    },
+    {
+      "date": "2026-12-09",
+      "equity_nok": 89170.22089458186,
+      "n_open": 5,
+      "n_pending": 2
     }
   ]
 }
