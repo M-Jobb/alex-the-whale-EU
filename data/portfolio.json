@@ -1,56 +1,9 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-09T05:35:58.446186+00:00",
+  "last_updated": "2026-12-10T09:26:50.887155+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 2280.766765367991,
-  "pending_orders": [
-    {
-      "symbol": "ZURN.SW",
-      "name": "Zurich Insurance",
-      "sector": "Insurance",
-      "region": "EUROPE",
-      "currency": "CHF",
-      "signal_type": "Markup",
-      "signal_pris_local": 630.5370245361328,
-      "stop_local": 617.4,
-      "target_local": 656.8110736083984,
-      "atr_local": 6.568512268066399,
-      "opprettet_dato": "2026-12-09T05:35:00.148469+00:00",
-      "utloper_dato": "2026-12-19T05:35:00.148469+00:00",
-      "signal_snapshot": {
-        "score": 81.13943151724543,
-        "rs_score": 84.04791600168981,
-        "vsa_score": 73.08352238912829,
-        "wyckoff_phase": "markup",
-        "triple_rs": true,
-        "obv_rising": "True",
-        "dato": "2026-12-08"
-      }
-    },
-    {
-      "symbol": "HOLN.SW",
-      "name": "Holcim",
-      "sector": "Construction",
-      "region": "EUROPE",
-      "currency": "CHF",
-      "signal_type": "Markup",
-      "signal_pris_local": 76.78200153350829,
-      "stop_local": 71.0892008972168,
-      "target_local": 88.16760280609128,
-      "atr_local": 2.846400318145747,
-      "opprettet_dato": "2026-12-09T05:35:00.148469+00:00",
-      "utloper_dato": "2026-12-19T05:35:00.148469+00:00",
-      "signal_snapshot": {
-        "score": 79.80029851062929,
-        "rs_score": 81.00099503543096,
-        "vsa_score": 65.0,
-        "wyckoff_phase": "accumulation",
-        "triple_rs": true,
-        "obv_rising": "True",
-        "dato": "2026-12-08"
-      }
-    }
-  ],
+  "pending_orders": [],
   "open_positions": [
     {
       "symbol": "FLTR.L",
@@ -265,11 +218,11 @@
       ],
       "opened_at": "2026-08-07T01:02:01.507439+00:00",
       "initial_stop_local": 57.97679985046386,
-      "current_stop_local": 78.09229557037354,
+      "current_stop_local": 79.69230167388916,
       "target_local": 103.83990489959716,
       "atr_local": 7.643850841522216,
       "stop_type": "trailing_atr",
-      "high_water_local": 93.37999725341797,
+      "high_water_local": 94.9800033569336,
       "low_water_local": 73.3377660350418,
       "pyramid_count": 1,
       "skipped_pyramids": [
@@ -452,6 +405,11 @@
           "trigger_dato": "2026-12-09T05:35:00.148469+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-10T09:26:01.566088+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -464,11 +422,11 @@
         "dato": "2026-08-04"
       },
       "mae_local": 64.86000061035156,
-      "mfe_local": 93.37999725341797,
+      "mfe_local": 94.9800033569336,
       "mae_pct": -11.559890467129087,
-      "mfe_pct": 27.32866339124609,
+      "mfe_pct": 29.510358021474016,
       "mae_dato": "2026-09-14T23:50:10.029660+00:00",
-      "mfe_dato": "2026-11-07T00:51:22.406536+00:00",
+      "mfe_dato": "2026-12-10T09:26:01.566088+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
       "orig_stop_pnl_pct": null,
@@ -524,6 +482,11 @@
         {
           "date": "2026-11-07T00:51:22.406536+00:00",
           "stop_local": 78.09229557037354,
+          "type": "trailing_atr_update"
+        },
+        {
+          "date": "2026-12-10T09:26:01.566088+00:00",
+          "stop_local": 79.69230167388916,
           "type": "trailing_atr_update"
         }
       ]
@@ -621,7 +584,7 @@
       "target_local": 983.9140478515621,
       "atr_local": 25.381011962890568,
       "stop_type": "wyckoff",
-      "high_water_local": 894.2000122070312,
+      "high_water_local": 900.7999877929688,
       "low_water_local": 883.2723899999997,
       "pyramid_count": 0,
       "skipped_pyramids": [],
@@ -635,11 +598,11 @@
         "dato": "2026-12-03"
       },
       "mae_local": 849.2000122070312,
-      "mfe_local": 894.2000122070312,
+      "mfe_local": 900.7999877929688,
       "mae_pct": -3.8575164557072217,
-      "mfe_pct": 1.2371746621709256,
+      "mfe_pct": 1.9843932620795535,
       "mae_dato": "2026-12-04T10:36:48.154840+00:00",
-      "mfe_dato": "2026-12-08T07:03:40.837726+00:00",
+      "mfe_dato": "2026-12-10T09:26:01.566088+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
       "orig_stop_pnl_pct": null,
@@ -4770,6 +4733,22 @@
         "obv_rising": "True",
         "dato": "2026-12-07"
       }
+    },
+    {
+      "symbol": "ZURN.SW",
+      "signal_pris": 630.5370245361328,
+      "open_pris": 672.0,
+      "gap_pct": 6.575819317568277,
+      "dato": "2026-12-10T09:26:01.566088+00:00",
+      "signal_snapshot": {
+        "score": 81.13943151724543,
+        "rs_score": 84.04791600168981,
+        "vsa_score": 73.08352238912829,
+        "wyckoff_phase": "markup",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-08"
+      }
     }
   ],
   "equity_curve": [
@@ -5660,6 +5639,12 @@
       "equity_nok": 89170.22089458186,
       "n_open": 5,
       "n_pending": 2
+    },
+    {
+      "date": "2026-12-10",
+      "equity_nok": 89067.37967754084,
+      "n_open": 5,
+      "n_pending": 0
     }
   ]
 }
