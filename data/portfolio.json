@@ -1,6 +1,6 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-10T09:26:50.887155+00:00",
+  "last_updated": "2026-12-11T10:53:32.299051+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 2280.766765367991,
   "pending_orders": [],
@@ -410,6 +410,11 @@
           "trigger_dato": "2026-12-10T09:26:01.566088+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-11T10:52:04.908186+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -534,11 +539,11 @@
         "obv_rising": "True",
         "dato": "2026-11-09"
       },
-      "mae_local": 450.20001220703125,
+      "mae_local": 446.20001220703125,
       "mfe_local": 479.1000061035156,
-      "mae_pct": -2.313147717763142,
+      "mae_pct": -3.181089518149538,
       "mfe_pct": 3.9577304656544854,
-      "mae_dato": "2026-11-24T05:17:07.701484+00:00",
+      "mae_dato": "2026-12-11T10:52:04.908186+00:00",
       "mfe_dato": "2026-11-18T02:50:52.098521+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
@@ -5643,6 +5648,12 @@
     {
       "date": "2026-12-10",
       "equity_nok": 89067.37967754084,
+      "n_open": 5,
+      "n_pending": 0
+    },
+    {
+      "date": "2026-12-11",
+      "equity_nok": 87984.61165691096,
       "n_open": 5,
       "n_pending": 0
     }
