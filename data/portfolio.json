@@ -1,6 +1,6 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-12T11:00:11.857502+00:00",
+  "last_updated": "2026-12-15T15:22:51.403180+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 2280.766765367991,
   "pending_orders": [
@@ -15,16 +15,39 @@
       "stop_local": 85.21099700927734,
       "target_local": 111.48050598144529,
       "atr_local": 4.378251495361326,
-      "opprettet_dato": "2026-12-12T10:59:08.290559+00:00",
-      "utloper_dato": "2026-12-22T10:59:08.290559+00:00",
+      "opprettet_dato": "2026-12-15T15:22:03.091635+00:00",
+      "utloper_dato": "2026-12-25T15:22:03.091635+00:00",
       "signal_snapshot": {
-        "score": 64.132606427524,
-        "rs_score": 75.44202142507999,
+        "score": 64.52839587334796,
+        "rs_score": 76.76131957782655,
         "vsa_score": 65.0,
+        "wyckoff_phase": "distribution",
+        "triple_rs": true,
+        "obv_rising": "True",
+        "dato": "2026-12-15"
+      }
+    },
+    {
+      "symbol": "LHA.DE",
+      "name": "Lufthansa",
+      "sector": "Travel Leisure",
+      "region": "EUROPE",
+      "currency": "EUR",
+      "signal_type": "Markup",
+      "signal_pris_local": 9.091229524612427,
+      "stop_local": 8.294719753265381,
+      "target_local": 10.684249067306517,
+      "atr_local": 0.39825488567352263,
+      "opprettet_dato": "2026-12-15T15:22:03.091635+00:00",
+      "utloper_dato": "2026-12-25T15:22:03.091635+00:00",
+      "signal_snapshot": {
+        "score": 71.8197086072608,
+        "rs_score": 72.99518703086359,
+        "vsa_score": 93.0705083266724,
         "wyckoff_phase": "distribution",
         "triple_rs": false,
         "obv_rising": "True",
-        "dato": "2026-12-11"
+        "dato": "2026-12-15"
       }
     }
   ],
@@ -242,11 +265,11 @@
       ],
       "opened_at": "2026-08-07T01:02:01.507439+00:00",
       "initial_stop_local": 57.97679985046386,
-      "current_stop_local": 79.69230167388916,
+      "current_stop_local": 81.49229709625244,
       "target_local": 103.83990489959716,
       "atr_local": 7.643850841522216,
       "stop_type": "trailing_atr",
-      "high_water_local": 94.9800033569336,
+      "high_water_local": 96.77999877929688,
       "low_water_local": 73.3377660350418,
       "pyramid_count": 1,
       "skipped_pyramids": [
@@ -444,6 +467,11 @@
           "trigger_dato": "2026-12-12T10:59:08.290559+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-15T15:22:03.091635+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -456,11 +484,11 @@
         "dato": "2026-08-04"
       },
       "mae_local": 64.86000061035156,
-      "mfe_local": 94.9800033569336,
+      "mfe_local": 96.77999877929688,
       "mae_pct": -11.559890467129087,
-      "mfe_pct": 29.510358021474016,
+      "mfe_pct": 31.96474887584393,
       "mae_dato": "2026-09-14T23:50:10.029660+00:00",
-      "mfe_dato": "2026-12-10T09:26:01.566088+00:00",
+      "mfe_dato": "2026-12-15T15:22:03.091635+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
       "orig_stop_pnl_pct": null,
@@ -521,6 +549,11 @@
         {
           "date": "2026-12-10T09:26:01.566088+00:00",
           "stop_local": 79.69230167388916,
+          "type": "trailing_atr_update"
+        },
+        {
+          "date": "2026-12-15T15:22:03.091635+00:00",
+          "stop_local": 81.49229709625244,
           "type": "trailing_atr_update"
         }
       ]
@@ -5691,6 +5724,12 @@
       "equity_nok": 88683.43976665217,
       "n_open": 5,
       "n_pending": 1
+    },
+    {
+      "date": "2026-12-15",
+      "equity_nok": 87999.18000102717,
+      "n_open": 5,
+      "n_pending": 2
     }
   ]
 }
