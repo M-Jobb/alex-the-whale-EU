@@ -1,6 +1,6 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-16T09:30:09.881495+00:00",
+  "last_updated": "2026-12-17T01:46:47.094611+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 2280.766765367991,
   "pending_orders": [
@@ -10,44 +10,44 @@
       "sector": "Industrial Goods",
       "region": "OSLO",
       "currency": "NOK",
-      "signal_type": "Spring",
-      "signal_pris_local": 89.1500015258789,
-      "stop_local": 83.4719970703125,
-      "target_local": 100.50601043701172,
-      "atr_local": 2.8390022277832045,
-      "opprettet_dato": "2026-12-16T09:29:08.230591+00:00",
-      "utloper_dato": "2026-12-26T09:29:08.230591+00:00",
+      "signal_type": "Markup",
+      "signal_pris_local": 93.96749999999999,
+      "stop_local": 85.21099700927734,
+      "target_local": 111.48050598144529,
+      "atr_local": 4.378251495361326,
+      "opprettet_dato": "2026-12-17T01:45:35.136293+00:00",
+      "utloper_dato": "2026-12-27T01:45:35.136293+00:00",
       "signal_snapshot": {
-        "score": 84.57526400146055,
-        "rs_score": 83.0513185583263,
+        "score": 76.68138785487203,
+        "rs_score": 76.73839806969792,
         "vsa_score": 72.1995614465422,
-        "wyckoff_phase": "accumulation",
+        "wyckoff_phase": "distribution",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-16"
+        "dato": "2026-12-15"
       }
     },
     {
-      "symbol": "BMW.DE",
-      "name": "BMW",
-      "sector": "Automobiles",
+      "symbol": "REL.L",
+      "name": "RELX",
+      "sector": "Media",
       "region": "EUROPE",
-      "currency": "EUR",
+      "currency": "GBP",
       "signal_type": "Markup",
-      "signal_pris_local": 59.415598926544185,
-      "stop_local": 51.3911986541748,
-      "target_local": 75.46439947128295,
-      "atr_local": 4.012200136184692,
-      "opprettet_dato": "2026-12-16T09:29:08.230591+00:00",
-      "utloper_dato": "2026-12-26T09:29:08.230591+00:00",
+      "signal_pris_local": 31.446449999999995,
+      "stop_local": 28.469,
+      "target_local": 37.40134999999998,
+      "atr_local": 1.488724999999997,
+      "opprettet_dato": "2026-12-17T01:45:35.136293+00:00",
+      "utloper_dato": "2026-12-27T01:45:35.136293+00:00",
       "signal_snapshot": {
-        "score": 87.75864747733011,
-        "rs_score": 93.79945984959507,
-        "vsa_score": 78.72936507483868,
-        "wyckoff_phase": "accumulation",
+        "score": 79.08428961570596,
+        "rs_score": 76.01109446819878,
+        "vsa_score": 74.26987091748776,
+        "wyckoff_phase": "markup",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-16"
+        "dato": "2026-12-15"
       }
     },
     {
@@ -61,16 +61,16 @@
       "stop_local": 8.294719753265381,
       "target_local": 10.684249067306517,
       "atr_local": 0.39825488567352263,
-      "opprettet_dato": "2026-12-16T09:29:08.230591+00:00",
-      "utloper_dato": "2026-12-26T09:29:08.230591+00:00",
+      "opprettet_dato": "2026-12-17T01:45:35.136293+00:00",
+      "utloper_dato": "2026-12-27T01:45:35.136293+00:00",
       "signal_snapshot": {
-        "score": 69.38657084671833,
-        "rs_score": 74.22302976927591,
+        "score": 68.98654998423225,
+        "rs_score": 72.88962689432236,
         "vsa_score": 83.73220638645184,
         "wyckoff_phase": "distribution",
         "triple_rs": false,
         "obv_rising": "True",
-        "dato": "2026-12-16"
+        "dato": "2026-12-15"
       }
     }
   ],
@@ -498,6 +498,11 @@
         },
         {
           "trigger_dato": "2026-12-16T09:29:08.230591+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-17T01:45:35.136293+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
         }
@@ -5762,6 +5767,12 @@
     {
       "date": "2026-12-16",
       "equity_nok": 88360.22054362971,
+      "n_open": 5,
+      "n_pending": 3
+    },
+    {
+      "date": "2026-12-17",
+      "equity_nok": 88259.48967815119,
       "n_open": 5,
       "n_pending": 3
     }
