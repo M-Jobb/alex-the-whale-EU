@@ -1,9 +1,32 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-19T00:22:27.088872+00:00",
+  "last_updated": "2026-12-22T02:39:17.312708+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 2280.766765367991,
   "pending_orders": [
+    {
+      "symbol": "EQNR.OL",
+      "name": "Equinor",
+      "sector": "Energy",
+      "region": "OSLO",
+      "currency": "NOK",
+      "signal_type": "Spring",
+      "signal_pris_local": 376.5,
+      "stop_local": 357.59999999999997,
+      "target_local": 414.30000000000007,
+      "atr_local": 9.450000000000017,
+      "opprettet_dato": "2026-12-22T02:38:19.458461+00:00",
+      "utloper_dato": "2027-01-01T02:38:19.458461+00:00",
+      "signal_snapshot": {
+        "score": 78.42403235329876,
+        "rs_score": 59.746774510995856,
+        "vsa_score": 75.0,
+        "wyckoff_phase": "accumulation",
+        "triple_rs": false,
+        "obv_rising": "True",
+        "dato": "2026-12-18"
+      }
+    },
     {
       "symbol": "HAFNI.OL",
       "name": "Hafnia",
@@ -11,20 +34,20 @@
       "region": "OSLO",
       "currency": "NOK",
       "signal_type": "Spring",
-      "signal_pris_local": 81.94999694824219,
+      "signal_pris_local": 83.0,
       "stop_local": 76.8,
-      "target_local": 92.24999084472657,
-      "atr_local": 2.574998474121095,
-      "opprettet_dato": "2026-12-19T00:21:17.223124+00:00",
-      "utloper_dato": "2026-12-29T00:21:17.223124+00:00",
+      "target_local": 95.4,
+      "atr_local": 3.1000000000000014,
+      "opprettet_dato": "2026-12-22T02:38:19.458461+00:00",
+      "utloper_dato": "2027-01-01T02:38:19.458461+00:00",
       "signal_snapshot": {
-        "score": 69.56397494423597,
-        "rs_score": 59.083841089053585,
+        "score": 69.14116819277174,
+        "rs_score": 57.674485250839524,
         "vsa_score": 92.79607539173298,
         "wyckoff_phase": "distribution",
         "triple_rs": false,
         "obv_rising": "True",
-        "dato": "2026-12-17"
+        "dato": "2026-12-18"
       }
     },
     {
@@ -38,16 +61,16 @@
       "stop_local": 127.39999999999999,
       "target_local": 159.76249999999993,
       "atr_local": 5.39374999999999,
-      "opprettet_dato": "2026-12-19T00:21:17.223124+00:00",
-      "utloper_dato": "2026-12-29T00:21:17.223124+00:00",
+      "opprettet_dato": "2026-12-22T02:38:19.458461+00:00",
+      "utloper_dato": "2027-01-01T02:38:19.458461+00:00",
       "signal_snapshot": {
-        "score": 73.15009996855815,
-        "rs_score": 79.48298710643793,
+        "score": 71.11680786290498,
+        "rs_score": 72.70534675426066,
         "vsa_score": 71.01734612208925,
         "wyckoff_phase": "unclear",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-17"
+        "dato": "2026-12-18"
       }
     },
     {
@@ -61,16 +84,16 @@
       "stop_local": 54.13520164489746,
       "target_local": 69.97639348983765,
       "atr_local": 2.640198640823364,
-      "opprettet_dato": "2026-12-19T00:21:17.223124+00:00",
-      "utloper_dato": "2026-12-29T00:21:17.223124+00:00",
+      "opprettet_dato": "2026-12-22T02:38:19.458461+00:00",
+      "utloper_dato": "2027-01-01T02:38:19.458461+00:00",
       "signal_snapshot": {
-        "score": 87.78869028595092,
-        "rs_score": 93.89960254499773,
+        "score": 87.3287214972488,
+        "rs_score": 92.36637324932398,
         "vsa_score": 78.72936507483868,
         "wyckoff_phase": "accumulation",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-17"
+        "dato": "2026-12-18"
       }
     },
     {
@@ -84,39 +107,39 @@
       "stop_local": 4.2728,
       "target_local": 5.314355368041991,
       "atr_local": 0.17359256134033174,
-      "opprettet_dato": "2026-12-19T00:21:17.223124+00:00",
-      "utloper_dato": "2026-12-29T00:21:17.223124+00:00",
+      "opprettet_dato": "2026-12-22T02:38:19.458461+00:00",
+      "utloper_dato": "2027-01-01T02:38:19.458461+00:00",
       "signal_snapshot": {
-        "score": 81.66669768458658,
-        "rs_score": 84.9948606209905,
+        "score": 77.40830656857486,
+        "rs_score": 70.80022356761812,
         "vsa_score": 67.2274649942981,
         "wyckoff_phase": "accumulation",
         "triple_rs": true,
         "obv_rising": "False",
-        "dato": "2026-12-17"
+        "dato": "2026-12-18"
       }
     },
     {
-      "symbol": "LHA.DE",
-      "name": "Lufthansa",
-      "sector": "Travel Leisure",
+      "symbol": "ENI.MI",
+      "name": "Eni",
+      "sector": "Energy",
       "region": "EUROPE",
       "currency": "EUR",
-      "signal_type": "Markup",
-      "signal_pris_local": 9.091229524612427,
-      "stop_local": 8.294719753265381,
-      "target_local": 10.684249067306517,
-      "atr_local": 0.39825488567352263,
-      "opprettet_dato": "2026-12-19T00:21:17.223124+00:00",
-      "utloper_dato": "2026-12-29T00:21:17.223124+00:00",
+      "signal_type": "Spring",
+      "signal_pris_local": 23.6299991607666,
+      "stop_local": 22.646400146484375,
+      "target_local": 25.597197189331055,
+      "atr_local": 0.4917995071411134,
+      "opprettet_dato": "2026-12-22T02:38:19.458461+00:00",
+      "utloper_dato": "2027-01-01T02:38:19.458461+00:00",
       "signal_snapshot": {
-        "score": 72.01195731043833,
-        "rs_score": 82.97431798167595,
-        "vsa_score": 83.73220638645184,
+        "score": 60.659372024227395,
+        "rs_score": 53.40353566538338,
+        "vsa_score": 68.79437108204127,
         "wyckoff_phase": "distribution",
-        "triple_rs": true,
-        "obv_rising": "True",
-        "dato": "2026-12-17"
+        "triple_rs": false,
+        "obv_rising": "False",
+        "dato": "2026-12-18"
       }
     }
   ],
@@ -561,6 +584,11 @@
           "trigger_dato": "2026-12-19T00:21:17.223124+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-22T02:38:19.458461+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -740,7 +768,7 @@
       "target_local": 983.9140478515621,
       "atr_local": 25.381011962890568,
       "stop_type": "wyckoff",
-      "high_water_local": 900.7999877929688,
+      "high_water_local": 904.7999877929688,
       "low_water_local": 883.2723899999997,
       "pyramid_count": 0,
       "skipped_pyramids": [],
@@ -754,11 +782,11 @@
         "dato": "2026-12-03"
       },
       "mae_local": 849.2000122070312,
-      "mfe_local": 900.7999877929688,
+      "mfe_local": 904.7999877929688,
       "mae_pct": -3.8575164557072217,
-      "mfe_pct": 1.9843932620795535,
+      "mfe_pct": 2.4372546947798224,
       "mae_dato": "2026-12-04T10:36:48.154840+00:00",
-      "mfe_dato": "2026-12-10T09:26:01.566088+00:00",
+      "mfe_dato": "2026-12-22T02:38:19.458461+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
       "orig_stop_pnl_pct": null,
@@ -5843,6 +5871,12 @@
       "equity_nok": 87750.91179729182,
       "n_open": 5,
       "n_pending": 5
+    },
+    {
+      "date": "2026-12-22",
+      "equity_nok": 89046.1410300799,
+      "n_open": 5,
+      "n_pending": 6
     }
   ]
 }
