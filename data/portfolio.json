@@ -1,6 +1,6 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-26T01:05:03.105630+00:00",
+  "last_updated": "2026-12-29T03:38:20.661343+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 2280.766765367991,
   "pending_orders": [
@@ -15,39 +15,16 @@
       "stop_local": 19.139400672912597,
       "target_local": 25.82009934425354,
       "atr_local": 1.1134497785568236,
-      "opprettet_dato": "2026-12-26T01:04:12.127491+00:00",
-      "utloper_dato": "2027-01-05T01:04:12.127491+00:00",
+      "opprettet_dato": "2026-12-29T03:37:02.297388+00:00",
+      "utloper_dato": "2027-01-08T03:37:02.297388+00:00",
       "signal_snapshot": {
-        "score": 66.16401722798494,
-        "rs_score": 82.2133907599498,
+        "score": 66.15816474645568,
+        "rs_score": 82.19388248818561,
         "vsa_score": 65.0,
         "wyckoff_phase": "distribution",
         "triple_rs": true,
         "obv_rising": "True",
         "dato": "2026-12-23"
-      }
-    },
-    {
-      "symbol": "ASML.AS",
-      "name": "ASML",
-      "sector": "Technology",
-      "region": "EUROPE",
-      "currency": "EUR",
-      "signal_type": "Markup",
-      "signal_pris_local": 1280.37,
-      "stop_local": 1121.12,
-      "target_local": 1598.87,
-      "atr_local": 79.625,
-      "opprettet_dato": "2026-12-26T01:04:12.127491+00:00",
-      "utloper_dato": "2027-01-05T01:04:12.127491+00:00",
-      "signal_snapshot": {
-        "score": 72.24113025252493,
-        "rs_score": 55.80376750841645,
-        "vsa_score": 65.0,
-        "wyckoff_phase": "accumulation",
-        "triple_rs": false,
-        "obv_rising": "True",
-        "dato": "2026-12-24"
       }
     }
   ],
@@ -517,6 +494,11 @@
           "trigger_dato": "2026-12-26T01:04:12.127491+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-29T03:37:02.297388+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -639,11 +621,11 @@
       ],
       "opened_at": "2026-11-12T02:12:37.460540+00:00",
       "initial_stop_local": 415.4219940185547,
-      "current_stop_local": 443.5489878845215,
+      "current_stop_local": 444.5489878845215,
       "target_local": 539.7750303649901,
       "atr_local": 20.72550605773924,
       "stop_type": "trailing_atr",
-      "high_water_local": 485.0,
+      "high_water_local": 486.0,
       "low_water_local": 460.8603938903808,
       "pyramid_count": 0,
       "skipped_pyramids": [
@@ -654,6 +636,11 @@
         },
         {
           "trigger_dato": "2026-12-26T01:04:12.127491+00:00",
+          "trigger_pris": 481.5858999481201,
+          "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-29T03:37:02.297388+00:00",
           "trigger_pris": 481.5858999481201,
           "grunn": "for lite kontanter"
         }
@@ -668,11 +655,11 @@
         "dato": "2026-11-09"
       },
       "mae_local": 446.20001220703125,
-      "mfe_local": 485.0,
+      "mfe_local": 486.0,
       "mae_pct": -3.181089518149538,
-      "mfe_pct": 5.237943296850323,
+      "mfe_pct": 5.45492874694693,
       "mae_dato": "2026-12-11T10:52:04.908186+00:00",
-      "mfe_dato": "2026-12-25T01:13:53.688434+00:00",
+      "mfe_dato": "2026-12-29T03:37:02.297388+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
       "orig_stop_pnl_pct": null,
@@ -689,6 +676,11 @@
           "date": "2026-12-25T01:13:53.688434+00:00",
           "stop_local": 443.5489878845215,
           "type": "trailing_atr_initial"
+        },
+        {
+          "date": "2026-12-29T03:37:02.297388+00:00",
+          "stop_local": 444.5489878845215,
+          "type": "trailing_atr_update"
         }
       ]
     },
@@ -733,6 +725,11 @@
         },
         {
           "trigger_dato": "2026-12-26T01:04:12.127491+00:00",
+          "trigger_pris": 908.6534019628903,
+          "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-29T03:37:02.297388+00:00",
           "trigger_pris": 908.6534019628903,
           "grunn": "for lite kontanter"
         }
@@ -5871,6 +5868,12 @@
       "equity_nok": 91269.68994975764,
       "n_open": 5,
       "n_pending": 2
+    },
+    {
+      "date": "2026-12-29",
+      "equity_nok": 91250.83013225275,
+      "n_open": 5,
+      "n_pending": 1
     }
   ]
 }
