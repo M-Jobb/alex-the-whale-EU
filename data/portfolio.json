@@ -1,30 +1,30 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-29T03:38:20.661343+00:00",
+  "last_updated": "2026-12-30T01:51:28.689238+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 2280.766765367991,
   "pending_orders": [
     {
-      "symbol": "DNO.OL",
-      "name": "DNO",
-      "sector": "Energy",
-      "region": "OSLO",
-      "currency": "NOK",
+      "symbol": "CAST.ST",
+      "name": "Castellum",
+      "sector": "Real Estate",
+      "region": "NORDIC",
+      "currency": "SEK",
       "signal_type": "Markup",
-      "signal_pris_local": 21.366300230026244,
-      "stop_local": 19.139400672912597,
-      "target_local": 25.82009934425354,
-      "atr_local": 1.1134497785568236,
-      "opprettet_dato": "2026-12-29T03:37:02.297388+00:00",
-      "utloper_dato": "2027-01-08T03:37:02.297388+00:00",
+      "signal_pris_local": 138.18749999999997,
+      "stop_local": 127.39999999999999,
+      "target_local": 159.76249999999993,
+      "atr_local": 5.39374999999999,
+      "opprettet_dato": "2026-12-30T01:50:24.205816+00:00",
+      "utloper_dato": "2027-01-09T01:50:24.205816+00:00",
       "signal_snapshot": {
-        "score": 66.15816474645568,
-        "rs_score": 82.19388248818561,
+        "score": 80.22082425677331,
+        "rs_score": 89.06941418924436,
         "vsa_score": 65.0,
-        "wyckoff_phase": "distribution",
+        "wyckoff_phase": "markup",
         "triple_rs": true,
         "obv_rising": "True",
-        "dato": "2026-12-23"
+        "dato": "2026-12-28"
       }
     }
   ],
@@ -499,6 +499,11 @@
           "trigger_dato": "2026-12-29T03:37:02.297388+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-30T01:50:24.205816+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -643,6 +648,11 @@
           "trigger_dato": "2026-12-29T03:37:02.297388+00:00",
           "trigger_pris": 481.5858999481201,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-30T01:50:24.205816+00:00",
+          "trigger_pris": 481.5858999481201,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -710,11 +720,11 @@
       ],
       "opened_at": "2026-12-04T10:36:48.154840+00:00",
       "initial_stop_local": 831.6279760742187,
-      "current_stop_local": 862.0379638671876,
+      "current_stop_local": 868.4379882812501,
       "target_local": 983.9140478515621,
       "atr_local": 25.381011962890568,
       "stop_type": "trailing_atr",
-      "high_water_local": 912.7999877929688,
+      "high_water_local": 919.2000122070312,
       "low_water_local": 883.2723899999997,
       "pyramid_count": 0,
       "skipped_pyramids": [
@@ -732,6 +742,11 @@
           "trigger_dato": "2026-12-29T03:37:02.297388+00:00",
           "trigger_pris": 908.6534019628903,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2026-12-30T01:50:24.205816+00:00",
+          "trigger_pris": 908.6534019628903,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -744,11 +759,11 @@
         "dato": "2026-12-03"
       },
       "mae_local": 849.2000122070312,
-      "mfe_local": 912.7999877929688,
+      "mfe_local": 919.2000122070312,
       "mae_pct": -3.8575164557072217,
-      "mfe_pct": 3.3429775601803824,
+      "mfe_pct": 4.067558616547662,
       "mae_dato": "2026-12-04T10:36:48.154840+00:00",
-      "mfe_dato": "2026-12-25T01:13:53.688434+00:00",
+      "mfe_dato": "2026-12-30T01:50:24.205816+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
       "orig_stop_pnl_pct": null,
@@ -765,6 +780,11 @@
           "date": "2026-12-25T01:13:53.688434+00:00",
           "stop_local": 862.0379638671876,
           "type": "trailing_atr_initial"
+        },
+        {
+          "date": "2026-12-30T01:50:24.205816+00:00",
+          "stop_local": 868.4379882812501,
+          "type": "trailing_atr_update"
         }
       ]
     }
@@ -5872,6 +5892,12 @@
     {
       "date": "2026-12-29",
       "equity_nok": 91250.83013225275,
+      "n_open": 5,
+      "n_pending": 1
+    },
+    {
+      "date": "2026-12-30",
+      "equity_nok": 91559.97972942072,
       "n_open": 5,
       "n_pending": 1
     }
