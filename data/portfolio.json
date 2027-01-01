@@ -1,6 +1,6 @@
 {
   "created_at": "2026-05-12T00:00:00+00:00",
-  "last_updated": "2026-12-31T01:39:54.020320+00:00",
+  "last_updated": "2027-01-01T01:53:23.098937+00:00",
   "start_kapital_nok": 100000.0,
   "kontanter_nok": 2280.766765367991,
   "pending_orders": [],
@@ -218,11 +218,11 @@
       ],
       "opened_at": "2026-08-07T01:02:01.507439+00:00",
       "initial_stop_local": 57.97679985046386,
-      "current_stop_local": 83.31229679107666,
+      "current_stop_local": 83.352297706604,
       "target_local": 103.83990489959716,
       "atr_local": 7.643850841522216,
       "stop_type": "trailing_atr",
-      "high_water_local": 98.5999984741211,
+      "high_water_local": 98.63999938964844,
       "low_water_local": 73.3377660350418,
       "pyramid_count": 1,
       "skipped_pyramids": [
@@ -485,6 +485,11 @@
           "trigger_dato": "2026-12-31T01:39:08.087320+00:00",
           "trigger_pris": 88.62546771808623,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2027-01-01T01:51:58.003790+00:00",
+          "trigger_pris": 88.62546771808623,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -497,11 +502,11 @@
         "dato": "2026-08-04"
       },
       "mae_local": 64.86000061035156,
-      "mfe_local": 98.5999984741211,
+      "mfe_local": 98.63999938964844,
       "mae_pct": -11.559890467129087,
-      "mfe_pct": 34.44641663479175,
+      "mfe_pct": 34.50096004085657,
       "mae_dato": "2026-09-14T23:50:10.029660+00:00",
-      "mfe_dato": "2026-12-25T01:13:53.688434+00:00",
+      "mfe_dato": "2027-01-01T01:51:58.003790+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
       "orig_stop_pnl_pct": null,
@@ -578,6 +583,11 @@
           "date": "2026-12-25T01:13:53.688434+00:00",
           "stop_local": 83.31229679107666,
           "type": "trailing_atr_update"
+        },
+        {
+          "date": "2027-01-01T01:51:58.003790+00:00",
+          "stop_local": 83.352297706604,
+          "type": "trailing_atr_update"
         }
       ]
     },
@@ -607,11 +617,11 @@
       ],
       "opened_at": "2026-11-12T02:12:37.460540+00:00",
       "initial_stop_local": 415.4219940185547,
-      "current_stop_local": 445.4489817810059,
+      "current_stop_local": 446.4489817810059,
       "target_local": 539.7750303649901,
       "atr_local": 20.72550605773924,
       "stop_type": "trailing_atr",
-      "high_water_local": 486.8999938964844,
+      "high_water_local": 487.8999938964844,
       "low_water_local": 460.8603938903808,
       "pyramid_count": 0,
       "skipped_pyramids": [
@@ -639,6 +649,11 @@
           "trigger_dato": "2026-12-31T01:39:08.087320+00:00",
           "trigger_pris": 481.5858999481201,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2027-01-01T01:51:58.003790+00:00",
+          "trigger_pris": 481.5858999481201,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -651,11 +666,11 @@
         "dato": "2026-11-09"
       },
       "mae_local": 446.20001220703125,
-      "mfe_local": 486.8999938964844,
+      "mfe_local": 487.8999938964844,
       "mae_pct": -3.181089518149538,
-      "mfe_pct": 5.650214327659775,
+      "mfe_pct": 5.867199777756382,
       "mae_dato": "2026-12-11T10:52:04.908186+00:00",
-      "mfe_dato": "2026-12-31T01:39:08.087320+00:00",
+      "mfe_dato": "2027-01-01T01:51:58.003790+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
       "orig_stop_pnl_pct": null,
@@ -681,6 +696,11 @@
         {
           "date": "2026-12-31T01:39:08.087320+00:00",
           "stop_local": 445.4489817810059,
+          "type": "trailing_atr_update"
+        },
+        {
+          "date": "2027-01-01T01:51:58.003790+00:00",
+          "stop_local": 446.4489817810059,
           "type": "trailing_atr_update"
         }
       ]
@@ -711,11 +731,11 @@
       ],
       "opened_at": "2026-12-04T10:36:48.154840+00:00",
       "initial_stop_local": 831.6279760742187,
-      "current_stop_local": 871.4379882812501,
+      "current_stop_local": 877.6380004882814,
       "target_local": 983.9140478515621,
       "atr_local": 25.381011962890568,
       "stop_type": "trailing_atr",
-      "high_water_local": 922.2000122070312,
+      "high_water_local": 928.4000244140625,
       "low_water_local": 883.2723899999997,
       "pyramid_count": 0,
       "skipped_pyramids": [
@@ -743,6 +763,11 @@
           "trigger_dato": "2026-12-31T01:39:08.087320+00:00",
           "trigger_pris": 908.6534019628903,
           "grunn": "for lite kontanter"
+        },
+        {
+          "trigger_dato": "2027-01-01T01:51:58.003790+00:00",
+          "trigger_pris": 908.6534019628903,
+          "grunn": "for lite kontanter"
         }
       ],
       "signal_snapshot": {
@@ -755,11 +780,11 @@
         "dato": "2026-12-03"
       },
       "mae_local": 849.2000122070312,
-      "mfe_local": 922.2000122070312,
+      "mfe_local": 928.4000244140625,
       "mae_pct": -3.8575164557072217,
-      "mfe_pct": 4.407204691072875,
+      "mfe_pct": 5.109141293781727,
       "mae_dato": "2026-12-04T10:36:48.154840+00:00",
-      "mfe_dato": "2026-12-31T01:39:08.087320+00:00",
+      "mfe_dato": "2027-01-01T01:51:58.003790+00:00",
       "orig_stop_truffet": false,
       "orig_stop_dato": null,
       "orig_stop_pnl_pct": null,
@@ -785,6 +810,11 @@
         {
           "date": "2026-12-31T01:39:08.087320+00:00",
           "stop_local": 871.4379882812501,
+          "type": "trailing_atr_update"
+        },
+        {
+          "date": "2027-01-01T01:51:58.003790+00:00",
+          "stop_local": 877.6380004882814,
           "type": "trailing_atr_update"
         }
       ]
@@ -5905,6 +5935,12 @@
     {
       "date": "2026-12-31",
       "equity_nok": 91629.4309318133,
+      "n_open": 5,
+      "n_pending": 0
+    },
+    {
+      "date": "2027-01-01",
+      "equity_nok": 91854.5104453631,
       "n_open": 5,
       "n_pending": 0
     }
